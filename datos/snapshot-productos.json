@@ -1,9 +1,21 @@
 {
-  "updatedAt": "2026-11-26T15:37:47Z",
+  "updatedAt": "2026-12-01T06:42:03Z",
   "source": "https://tiendadeareadepicnic.mitiendanube.com/productos",
   "store": "tiendadeareadepicnic.mitiendanube.com",
-  "count": 12,
+  "count": 13,
   "products": [
+    {
+      "slug": "preventa-mi-primer-libro-beatle-1fdtw",
+      "name": "Preventa Mi primer libro Beatle",
+      "price": 20000,
+      "currency": "ARS",
+      "stock": 1000,
+      "availability": "InStock",
+      "image": "https://acdn-us.mitiendanube.com/stores/007/631/689/products/img_9648-jpg-5ae06154835c8a7f7317960830376822-480-0.webp",
+      "description": "Descubrí Mi primer libro Beatle, un libro infantil ilustrado para acercar la historia y la música de Los Beatles a los chicos. Editorial Área de Picnic.",
+      "weight": 0.14,
+      "url": "https://tiendadeareadepicnic.mitiendanube.com/productos/preventa-mi-primer-libro-beatle-1fdtw/"
+    },
     {
       "slug": "kit-tero-viajero",
       "name": "Tero Viajero + El barrio en Tero de regalo!!!",
