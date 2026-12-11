@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-06T02:37:14Z",
+  "updatedAt": "2026-12-11T04:40:22Z",
   "source": "https://tiendadeareadepicnic.mitiendanube.com/productos",
   "store": "tiendadeareadepicnic.mitiendanube.com",
   "count": 13,
   "products": [
     {
       "slug": "preventa-mi-primer-libro-beatle-1fdtw",
-      "name": "Preventa Mi primer libro Beatle",
-      "price": 20000,
+      "name": "Mi primer libro Beatle",
+      "price": 24000,
       "currency": "ARS",
-      "stock": 997,
+      "stock": 988,
       "availability": "InStock",
       "image": "https://acdn-us.mitiendanube.com/stores/007/631/689/products/img_9648-jpg-5ae06154835c8a7f7317960830376822-480-0.webp",
       "description": "Descubrí Mi primer libro Beatle, un libro infantil ilustrado para acercar la historia y la música de Los Beatles a los chicos. Editorial Área de Picnic.",
